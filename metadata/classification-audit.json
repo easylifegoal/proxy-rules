@@ -226,6 +226,21 @@
       "before": "ai",
       "examples": [
         {
+          "left_entry": "+.ai.meta.com",
+          "right_entry": "+.meta.com",
+          "witness": "ai.meta.com"
+        },
+        {
+          "left_entry": "+.aidemos.meta.com",
+          "right_entry": "+.meta.com",
+          "witness": "aidemos.meta.com"
+        },
+        {
+          "left_entry": "+.llama.com",
+          "right_entry": "+.llama.com",
+          "witness": "llama.com"
+        },
+        {
           "left_entry": "+.meta.ai",
           "right_entry": "+.meta.ai",
           "witness": "meta.ai"
@@ -244,9 +259,14 @@
           "left_entry": "+.muse.ai",
           "right_entry": "+.muse.ai",
           "witness": "muse.ai"
+        },
+        {
+          "left_entry": "+.vibes.ai",
+          "right_entry": "+.vibes.ai",
+          "witness": "vibes.ai"
         }
       ],
-      "overlap_count": 4
+      "overlap_count": 8
     },
     {
       "after": "google_domain",
