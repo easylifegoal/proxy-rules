@@ -3,6 +3,7 @@
 DOMAIN,abematv.akamaized.net
 DOMAIN,adeventtracker.spotify.com
 DOMAIN,adstudio-assets.scdn.co
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,amp-api.podcasts.apple.com
@@ -335,6 +336,7 @@ DOMAIN-SUFFIX,wwwapplemusic.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

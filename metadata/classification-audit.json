@@ -273,24 +273,19 @@
       "before": "ai",
       "examples": [
         {
+          "left_entry": "+.ai.dev",
+          "right_entry": "+.ai.dev",
+          "witness": "ai.dev"
+        },
+        {
+          "left_entry": "+.ai.google.dev",
+          "right_entry": "+.google.dev",
+          "witness": "ai.google.dev"
+        },
+        {
           "left_entry": "+.ai.studio",
           "right_entry": "+.ai.studio",
           "witness": "ai.studio"
-        },
-        {
-          "left_entry": "+.aicode.googleapis.com",
-          "right_entry": "+.googleapis.com",
-          "witness": "aicode.googleapis.com"
-        },
-        {
-          "left_entry": "+.aida.googleapis.com",
-          "right_entry": "+.googleapis.com",
-          "witness": "aida.googleapis.com"
-        },
-        {
-          "left_entry": "+.aisandbox-pa.googleapis.com",
-          "right_entry": "+.googleapis.com",
-          "witness": "aisandbox-pa.googleapis.com"
         },
         {
           "left_entry": "+.aistudio.google.com",
@@ -308,6 +303,11 @@
           "witness": "antigravity.google"
         },
         {
+          "left_entry": "+.antigravity.google.com",
+          "right_entry": "+.google.com",
+          "witness": "antigravity.google.com"
+        },
+        {
           "left_entry": "+.bard.google.com",
           "right_entry": "+.google.com",
           "witness": "bard.google.com"
@@ -323,7 +323,7 @@
           "witness": "deepmind.google"
         }
       ],
-      "overlap_count": 66
+      "overlap_count": 61
     },
     {
       "after": "microsoft_domain",
@@ -365,11 +365,6 @@
           "witness": "copilot-proxy.githubusercontent.com"
         },
         {
-          "left_entry": "copilot-proxy.githubusercontent.com",
-          "right_entry": "copilot-proxy.githubusercontent.com",
-          "witness": "copilot-proxy.githubusercontent.com"
-        },
-        {
           "left_entry": "copilot-telemetry-service.githubusercontent.com",
           "right_entry": "+.githubusercontent.com",
           "witness": "copilot-telemetry-service.githubusercontent.com"
@@ -378,9 +373,14 @@
           "left_entry": "copilot-telemetry-service.githubusercontent.com",
           "right_entry": "copilot-telemetry-service.githubusercontent.com",
           "witness": "copilot-telemetry-service.githubusercontent.com"
+        },
+        {
+          "left_entry": "copilot-telemetry.githubusercontent.com",
+          "right_entry": "+.githubusercontent.com",
+          "witness": "copilot-telemetry.githubusercontent.com"
         }
       ],
-      "overlap_count": 23
+      "overlap_count": 19
     },
     {
       "after": "global_media_domain",
@@ -432,12 +432,12 @@
           "witness": "youtube"
         },
         {
-          "left_entry": "+.youtube-nocookie.com",
-          "right_entry": "+.youtube-nocookie.com",
-          "witness": "youtube-nocookie.com"
+          "left_entry": "+.youtube-3rd-party.com",
+          "right_entry": "+.youtube-3rd-party.com",
+          "witness": "youtube-3rd-party.com"
         }
       ],
-      "overlap_count": 180
+      "overlap_count": 181
     },
     {
       "after": "google_domain",
@@ -489,9 +489,9 @@
           "witness": "youtube"
         },
         {
-          "left_entry": "+.youtube-nocookie.com",
-          "right_entry": "+.youtube-nocookie.com",
-          "witness": "youtube-nocookie.com"
+          "left_entry": "+.youtube-3rd-party.com",
+          "right_entry": "+.youtube-3rd-party.com",
+          "witness": "youtube-3rd-party.com"
         }
       ],
       "overlap_count": 182
@@ -603,9 +603,9 @@
           "witness": "youtube"
         },
         {
-          "left_entry": "+.youtube-nocookie.com",
-          "right_entry": "+.youtube-nocookie.com",
-          "witness": "youtube-nocookie.com"
+          "left_entry": "+.youtube-3rd-party.com",
+          "right_entry": "+.youtube-3rd-party.com",
+          "witness": "youtube-3rd-party.com"
         }
       ],
       "overlap_count": 182
@@ -665,7 +665,7 @@
           "witness": "music.apple.com"
         }
       ],
-      "overlap_count": 28
+      "overlap_count": 29
     },
     {
       "after": "microsoft_domain",
@@ -677,24 +677,24 @@
           "witness": "1drv.com"
         },
         {
+          "left_entry": "+.1drv.ms",
+          "right_entry": "+.1drv.ms",
+          "witness": "1drv.ms"
+        },
+        {
           "left_entry": "+.livefilestore.com",
           "right_entry": "+.livefilestore.com",
           "witness": "livefilestore.com"
         },
         {
-          "left_entry": "+.microsoftpersonalcontent.com",
-          "right_entry": "+.microsoftpersonalcontent.com",
-          "witness": "microsoftpersonalcontent.com"
+          "left_entry": "+.onedrive.co",
+          "right_entry": "+.onedrive.co",
+          "witness": "onedrive.co"
         },
         {
-          "left_entry": "+.oneclient.sfx.ms",
-          "right_entry": "+.sfx.ms",
-          "witness": "oneclient.sfx.ms"
-        },
-        {
-          "left_entry": "+.onedrive",
-          "right_entry": "+.onedrive",
-          "witness": "onedrive"
+          "left_entry": "+.onedrive.co.uk",
+          "right_entry": "+.onedrive.co.uk",
+          "witness": "onedrive.co.uk"
         },
         {
           "left_entry": "+.onedrive.com",
@@ -702,27 +702,27 @@
           "witness": "onedrive.com"
         },
         {
+          "left_entry": "+.onedrive.eu",
+          "right_entry": "+.onedrive.eu",
+          "witness": "onedrive.eu"
+        },
+        {
           "left_entry": "+.onedrive.live.com",
           "right_entry": "+.live.com",
           "witness": "onedrive.live.com"
         },
         {
-          "left_entry": "+.onedriveupdater",
-          "right_entry": "+.onedriveupdater",
-          "witness": "onedriveupdater"
+          "left_entry": "+.onedrive.net",
+          "right_entry": "+.onedrive.net",
+          "witness": "onedrive.net"
         },
         {
-          "left_entry": "+.photos.live.com",
-          "right_entry": "+.live.com",
-          "witness": "photos.live.com"
-        },
-        {
-          "left_entry": "+.sharepoint.cn",
-          "right_entry": "+.sharepoint.cn",
-          "witness": "sharepoint.cn"
+          "left_entry": "+.onedrive.org",
+          "right_entry": "+.onedrive.org",
+          "witness": "onedrive.org"
         }
       ],
-      "overlap_count": 16
+      "overlap_count": 11
     },
     {
       "after": "microsoft_domain",
@@ -779,7 +779,7 @@
           "witness": "git.io"
         }
       ],
-      "overlap_count": 100
+      "overlap_count": 72
     }
   ],
   "samples": [
@@ -1110,7 +1110,7 @@
       "parent": "global_media_domain"
     },
     {
-      "checked_entries": 178,
+      "checked_entries": 179,
       "child": "youtube_domain",
       "parent": "global_media_domain"
     }
