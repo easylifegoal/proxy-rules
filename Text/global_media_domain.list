@@ -256,7 +256,6 @@
 +.vimeogoods.com
 +.vimeoondemand.com
 +.vimeostatus.com
-+.wide-youtube.l.google.com
 +.wimpmusic.com
 +.winticket.jp
 +.withyoutube.com
@@ -266,7 +265,6 @@
 +.youtube
 +.youtube-3rd-party.com
 +.youtube-nocookie.com
-+.youtube-ui.l.google.com
 +.youtube.ae
 +.youtube.al
 +.youtube.am
@@ -290,11 +288,16 @@
 +.youtube.co.id
 +.youtube.co.il
 +.youtube.co.in
++.youtube.co.it
 +.youtube.co.jp
 +.youtube.co.ke
 +.youtube.co.kr
 +.youtube.co.ma
++.youtube.co.me
++.youtube.co.ni
++.youtube.co.nl
 +.youtube.co.nz
++.youtube.co.rs
 +.youtube.co.th
 +.youtube.co.tz
 +.youtube.co.ug
@@ -312,6 +315,7 @@
 +.youtube.com.br
 +.youtube.com.by
 +.youtube.com.co
++.youtube.com.cy
 +.youtube.com.do
 +.youtube.com.ec
 +.youtube.com.ee
@@ -325,6 +329,7 @@
 +.youtube.com.hr
 +.youtube.com.jm
 +.youtube.com.jo
++.youtube.com.kh
 +.youtube.com.kw
 +.youtube.com.lb
 +.youtube.com.lv
@@ -357,17 +362,19 @@
 +.youtube.cz
 +.youtube.de
 +.youtube.dk
++.youtube.ec
 +.youtube.ee
 +.youtube.es
 +.youtube.fi
 +.youtube.fr
 +.youtube.ge
-+.youtube.googleapis.com
 +.youtube.gr
 +.youtube.gt
 +.youtube.hk
++.youtube.hn
 +.youtube.hr
 +.youtube.hu
++.youtube.id
 +.youtube.ie
 +.youtube.in
 +.youtube.iq
@@ -378,6 +385,7 @@
 +.youtube.kr
 +.youtube.kz
 +.youtube.la
++.youtube.li
 +.youtube.lk
 +.youtube.lt
 +.youtube.lu
@@ -419,8 +427,8 @@
 +.youtube.ug
 +.youtube.uy
 +.youtube.vn
++.youtubebrandcast.com
 +.youtubeeducation.com
-+.youtubeembeddedplayer.googleapis.com
 +.youtubefanfest.com
 +.youtubegaming.com
 +.youtubego.co.id
@@ -429,9 +437,10 @@
 +.youtubego.com.br
 +.youtubego.id
 +.youtubego.in
-+.youtubei.googleapis.com
 +.youtubekids.com
 +.youtubemobilesupport.com
++.youtubemusic.com
++.youtubetv.com
 +.yt.be
 +.ytimg.com
 abematv.akamaized.net
@@ -448,6 +457,7 @@ bloodhound.spotify.com
 cdn-spotify-experiments.conductrics.com
 d1g1f25tn8m2e6.cloudfront.net
 d1m7jfoe9zdc1j.cloudfront.net
+d1mgq2hv32qvw2.cloudfront.net
 d1mhjrowxxagfy.cloudfront.net
 d1ndex63qxojbr.cloudfront.net
 d1oca24q5dwo6d.cloudfront.net
@@ -489,6 +499,7 @@ hulu.playback.edge.bamgrid.com
 images-eu.ssl-images-amazon.com
 images-fe.ssl-images-amazon.com
 images-na.ssl-images-amazon.com
+jnn-pa.googleapis.com
 js-cdn.music.apple.com
 linear-abematv.akamaized.net
 msh.amazon.co.uk
@@ -503,4 +514,9 @@ static.siege-amazon.com
 tv.applemusic.com
 uts-api.itunes.apple.com
 vod-abematv.akamaized.net
+wide-youtube.l.google.com
+youtube-ui.l.google.com
+youtube.googleapis.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
 yt3.googleusercontent.com

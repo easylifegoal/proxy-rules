@@ -323,7 +323,7 @@
           "witness": "deepmind.google"
         }
       ],
-      "overlap_count": 61
+      "overlap_count": 64
     },
     {
       "after": "microsoft_domain",
@@ -412,11 +412,6 @@
           "witness": "googlevideo.com"
         },
         {
-          "left_entry": "+.wide-youtube.l.google.com",
-          "right_entry": "+.wide-youtube.l.google.com",
-          "witness": "wide-youtube.l.google.com"
-        },
-        {
           "left_entry": "+.withyoutube.com",
           "right_entry": "+.withyoutube.com",
           "witness": "withyoutube.com"
@@ -435,9 +430,14 @@
           "left_entry": "+.youtube-3rd-party.com",
           "right_entry": "+.youtube-3rd-party.com",
           "witness": "youtube-3rd-party.com"
+        },
+        {
+          "left_entry": "+.youtube-nocookie.com",
+          "right_entry": "+.youtube-nocookie.com",
+          "witness": "youtube-nocookie.com"
         }
       ],
-      "overlap_count": 181
+      "overlap_count": 196
     },
     {
       "after": "google_domain",
@@ -469,11 +469,6 @@
           "witness": "googlevideo.com"
         },
         {
-          "left_entry": "+.wide-youtube.l.google.com",
-          "right_entry": "+.google.com",
-          "witness": "wide-youtube.l.google.com"
-        },
-        {
           "left_entry": "+.withyoutube.com",
           "right_entry": "+.withyoutube.com",
           "witness": "withyoutube.com"
@@ -492,9 +487,14 @@
           "left_entry": "+.youtube-3rd-party.com",
           "right_entry": "+.youtube-3rd-party.com",
           "witness": "youtube-3rd-party.com"
+        },
+        {
+          "left_entry": "+.youtube-nocookie.com",
+          "right_entry": "+.youtube-nocookie.com",
+          "witness": "youtube-nocookie.com"
         }
       ],
-      "overlap_count": 182
+      "overlap_count": 197
     },
     {
       "after": "global_media_domain",
@@ -583,11 +583,6 @@
           "witness": "googlevideo.com"
         },
         {
-          "left_entry": "+.wide-youtube.l.google.com",
-          "right_entry": "+.google.com",
-          "witness": "wide-youtube.l.google.com"
-        },
-        {
           "left_entry": "+.withyoutube.com",
           "right_entry": "+.withyoutube.com",
           "witness": "withyoutube.com"
@@ -606,9 +601,14 @@
           "left_entry": "+.youtube-3rd-party.com",
           "right_entry": "+.youtube-3rd-party.com",
           "witness": "youtube-3rd-party.com"
+        },
+        {
+          "left_entry": "+.youtube-nocookie.com",
+          "right_entry": "+.youtube-nocookie.com",
+          "witness": "youtube-nocookie.com"
         }
       ],
-      "overlap_count": 182
+      "overlap_count": 197
     },
     {
       "after": "apple_no_resolve",
@@ -779,7 +779,7 @@
           "witness": "git.io"
         }
       ],
-      "overlap_count": 72
+      "overlap_count": 52
     }
   ],
   "samples": [
@@ -1110,7 +1110,7 @@
       "parent": "global_media_domain"
     },
     {
-      "checked_entries": 179,
+      "checked_entries": 194,
       "child": "youtube_domain",
       "parent": "global_media_domain"
     }
