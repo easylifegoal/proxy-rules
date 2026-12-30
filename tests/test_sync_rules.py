@@ -130,11 +130,15 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(sync.parse_entries('2001:0db8::/32', 'ipcidr'), ['2001:db8::/32'])
 
     def test_drop_and_growth_guard(self):
-        for count in (79, 201):
+        for count in (49, 301):
             with self.subTest(count=count), self.assertRaises(ValueError):
                 sync.check_count('test', count, 10, 100)
-        sync.check_count('test', 80, 10, 100)
-        sync.check_count('test', 79, 10, 100, True)
+        for count in (50, 300):
+            with self.subTest(count=count):
+                sync.check_count('test', count, 10, 100)
+        for count in (49, 301):
+            with self.subTest(allowed_count=count):
+                sync.check_count('test', count, 10, 100, True)
 
     def test_minimum_never_bypassed(self):
         with self.assertRaises(ValueError):

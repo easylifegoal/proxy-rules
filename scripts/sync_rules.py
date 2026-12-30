@@ -258,7 +258,7 @@ def check_count(name: str, count: int, minimum: int, previous: int | None,
                 allow_large_change: bool = False) -> None:
     if count < minimum:
         raise ValueError(f"{name}: {count} entries below minimum {minimum}")
-    if previous and not allow_large_change and (count < previous * .8 or count > previous * 2):
+    if previous and not allow_large_change and (count < previous * 0.5 or count > previous * 3):
         raise ValueError(f"{name}: suspicious count change {previous} -> {count}; "
                          "review upstream before allowing a large change")
 

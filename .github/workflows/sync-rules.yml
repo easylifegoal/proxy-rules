@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       allow_large_change:
-        description: 'I reviewed an upstream rule-count change (>20% drop or >2x growth)'
+        description: 'I reviewed an upstream rule-count change (>50% drop or >3x growth)'
         type: boolean
         default: false
   push:
